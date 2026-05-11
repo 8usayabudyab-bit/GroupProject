@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cloud Project</title>
+</head>
+
+<body>
+
+    <h1>Welcome to Our Cloud Project</h1>
+
+    <p>Created by Qusai Hussein Abuthiyab</p>
+
+    <p>Student ID: 202507214</p>
+
+    <img src="https://via.placeholder.com/200" alt="Project Image">
+
+    <br><br>
+
+    <a href="https://drive.google.com/">
+        Google Drive Folder
+    </a>
+
+</body>
+</html>
